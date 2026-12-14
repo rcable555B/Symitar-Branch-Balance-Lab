@@ -14,6 +14,8 @@ Run [branch.sql](branch.sql) in SQL Server for the same calculations. Branch nam
 
 [Read the article: How Credit Unions Can Turn Jack Henry Symitar Extracts Into AI-Ready Data](https://medium.com/@rcable555/how-credit-unions-can-turn-jack-henry-symitar-extracts-into-ai-ready-data-7a7dd11cb91a)
 
+[Watch the one-minute walkthrough: AI-Ready Doesn't Mean AI-Exposed](https://airsymdata.wordpress.com/2026/12/13/ai-ready-doesnt-mean-ai-exposed/)
+
 [Fluid Dashboards](https://airsymdata.wordpress.com/fluid-dashboards/) · [AI.R SYMDATA products](https://airsymdata.wordpress.com/products/) · [Store](https://payhip.com/SYMDATA)
 
 [YouTube demonstrations](https://www.youtube.com/@AIRSYMDATA) · [LinkedIn company page](https://www.linkedin.com/company/airsymdata)
